@@ -44,7 +44,7 @@ Write the detailed procedure here
 
 **Program:**
 
-/* Program to design a half subtractor and full subtractor circuit and verify its truth table in quartus using Verilog programming.
+``` Program to design a half subtractor and full subtractor circuit and verify its truth table in quartus using Verilog programming.
 Developed by: MOHAMMED HANEEF M
 RegisterNumber: 212225040249
 module FullADDSUB(a,b,c,sum,carry,BO,DIFF);
@@ -55,7 +55,7 @@ assign carry = a&b|b&c|a&c;
 assign DIFF = a^b^c;
 assign BO = ~a&b|b&c|~a&c;
 endmodule
-*/
+```
 
 **RTL Schematic**
 

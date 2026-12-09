@@ -64,6 +64,8 @@ endmodule
 
 **Output Timing Waveform**
 
+<img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/6b16ac84-c8fd-4f5d-a083-dd5c127c3c8a" />
+
 
 
 **Result:**
